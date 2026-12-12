@@ -1,25 +1,23 @@
-import React from 'react'
+import React from 'react';
 import Hero from '../components/Hero';
 import Banner from '../components/Banner';
-// import {Link} from 'react-router-dom';
 import Footer from '../components/Footer';
 import CarsContainer from '../components/CarsContainer';
 
-
 const Cars = () => {
-    return (
-        <>
-        <Hero hero="carsHero">
-                <Banner title="Search cars">
-                        {/* <Link to='/' className= "btn-primary">
-                            Return
-                        </Link> */}
-                </Banner>
-        </Hero>
-        <CarsContainer/>
-        <Footer/>
-        </>
-    )
-}
+  return (
+    <>
+      <Hero hero="carsHero">
+        <Banner
+          eyebrow="Our Collection"
+          title="The Fantasy Fleet"
+          subtitle="From agile executive sedans to head-turning exotic supercars—inspect every model and reserve effortlessly."
+        />
+      </Hero>
+      <CarsContainer />
+      <Footer />
+    </>
+  );
+};
 
-export default Cars
+export default Cars;
